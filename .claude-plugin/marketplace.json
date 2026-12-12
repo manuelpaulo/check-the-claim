@@ -1,0 +1,14 @@
+{
+  "name": "check-the-claim",
+  "owner": {
+    "name": "manuelpaulo"
+  },
+  "description": "Coding agents check your claims about the code before acting (arXiv:2612.01056).",
+  "plugins": [
+    {
+      "name": "check-the-claim",
+      "source": "./",
+      "description": "Verify the user's claims about the code before acting."
+    }
+  ]
+}

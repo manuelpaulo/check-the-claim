@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper it implements."
+title: "check-the-claim"
+authors:
+  - name: "manuelpaulo"
+repository-code: "https://github.com/manuelpaulo/check-the-claim"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Proceeding After Seeing: When Coding Agents Act on Users' False Claims About the Code"
+  authors:
+    - family-names: Sun
+      given-names: Yi
+  journal: "arXiv preprint arXiv:2612.01056"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.01056"

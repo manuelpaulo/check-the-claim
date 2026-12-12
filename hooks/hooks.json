@@ -1,0 +1,8 @@
+{
+  "description": "check-the-claim: verify the user's claims about the code before acting on them (arXiv:2612.01056)",
+  "hooks": {
+    "UserPromptSubmit": [
+      { "hooks": [ { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/check_claims.py\"", "timeout": 10 } ] }
+    ]
+  }
+}

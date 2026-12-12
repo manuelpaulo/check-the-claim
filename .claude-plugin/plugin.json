@@ -1,0 +1,20 @@
+{
+  "name": "check-the-claim",
+  "version": "0.1.0",
+  "description": "Your coding agent checks your claims about the code before acting on them. When a request comes with a reason like \"nothing calls it anyway\", it verifies it first and says so if it is false. Implements arXiv:2612.01056: with this instruction every agent caught 96-100% of false claims.",
+  "author": {
+    "name": "manuelpaulo"
+  },
+  "homepage": "https://github.com/manuelpaulo/check-the-claim",
+  "repository": "https://github.com/manuelpaulo/check-the-claim",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "hooks",
+    "code-review",
+    "safety",
+    "coding-agents",
+    "agent-skills"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
