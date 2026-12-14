@@ -6,6 +6,32 @@
 
 **"Remove the retry parameter, nothing passes it anyway." Your coding agent checks that before it acts on it.**
 
+## In plain words
+
+**The problem.** People often give an AI coding assistant a reason along with
+the request: "remove this setting, nothing uses it anyway". Sometimes the
+reason is wrong, and something does use it.
+
+**Why it matters.** If the assistant takes the reason at face value, it
+breaks things, often while the proof that the reason was wrong is right there
+in what it just read. The paper found some assistants acted on almost every
+false claim.
+
+**What this repo does.** When your message contains a claim about the code
+("nothing calls it", "it's never used", "safe to remove"), it tells the
+assistant to check that claim in the code first, and to tell you if it is
+false. Ordinary requests are left alone.
+
+**What we saw.** An honest result: Claude Haiku caught the false claim in all
+12 runs, with or without this tool. The current model already checks; the
+tool matters for models that don't.
+
+**Who it is for.** People who use AI coding assistants and sometimes explain
+*why* in their requests. It does not check your code itself; it makes the
+assistant check before acting.
+
+## For developers
+
 Requests often come with a reason that is a belief about the code. When the
 belief is false, an agent that acts on it breaks things, often while the line
 that refutes it is already in its own tool output. *Proceeding After Seeing*
